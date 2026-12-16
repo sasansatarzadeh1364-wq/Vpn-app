@@ -1,13 +1,13 @@
 # ============================================================
-#  ربات مدیریت پورت — نسخه نهایی تک‌فایلی
+#  ربات مدیریت پورت — نسخه نهایی و پایدار
 # ============================================================
 
 # ---------- فقط این خط رو عوض کن ----------
 BOT_TOKEN = "8888900886:AAFhLuKR2gSXOifbJQ6XUqR2rYHdBP40qXE"
 
 # ---------- از قبل تنظیم شده ----------
-ADMIN_IDS = {8933484035}              # آیدی عددی خودت ✅
-NOTIFY_CHAT_ID = -1004484718285       # کانال/گروه اعلان ✅
+ADMIN_IDS = {8933484035}              # آیدی عددی خودت
+NOTIFY_CHAT_ID = -1004484718285       # کانال/گروه اعلان
 
 # ---------- تنظیمات اختیاری ----------
 DB_PATH = "ports.db"
@@ -200,7 +200,7 @@ async def notify(app, text: str) -> None:
         await app.bot.send_message(
             chat_id=NOTIFY_CHAT_ID,
             text=text,
-            parse_mode="HTML",              # <-- این خط را اضافه کن
+            parse_mode="HTML",
             disable_web_page_preview=True,
         )
     except Exception as e:
